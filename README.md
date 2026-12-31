@@ -1,6 +1,6 @@
 # Diffusion MRI lab
 
-A free interactive course on diffusion MRI: 10 lessons with virtual experiments, 37 equations you can move, and one real brain scan.
+A free interactive course on diffusion MRI: 11 lessons with virtual experiments, 37 equations you can move, and one real brain scan.
 
 **Website:** https://mohammadhadiaarabi.github.io/dmri-lab/
 
@@ -18,6 +18,7 @@ Everything runs in your browser. You change a slider or drag a number, and the s
 8. **Tractography**: following fibres step by step, and the false connections it can make.
 9. **Microstructure**: models such as NODDI, and why different tissues can give the same FA.
 10. **Real brain**: a real scan, where you click a voxel and your browser fits the models.
+11. **Pipeline**: one real scan in 15 steps, from the raw images to the connectome.
 
 ## Use it without internet
 
