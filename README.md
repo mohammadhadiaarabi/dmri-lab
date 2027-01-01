@@ -20,6 +20,8 @@ Everything runs in your browser. You change a slider or drag a number, and the s
 10. **Real brain**: a real scan, where you click a voxel and your browser fits the models.
 11. **Pipeline**: one real scan in 15 steps, from the raw images to the connectome.
 
+Every lesson ends with a box "Do it in dmriplat": a few steps in our free software [dmriplat](https://github.com/mohammadhadiaarabi/dmriplat), with the numbers you should see in the same real scan.
+
 ## Use it without internet
 
 Download `index.html` and open it in your browser. The scan data are inside the file. Without internet, only the font changes.
